@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django
+db.sqlite3
+/media/
+/staticfiles/
+
+# Virtual environment
+my_venv/
+venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# Other system files
+*.log
+*.pot
+*.pyc
+*.pyd

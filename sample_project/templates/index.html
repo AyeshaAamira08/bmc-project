@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registeration for BMC</title>
+
+  {% load static %}
+
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  
+</head>
+<body>
+    
+   <div class="container">
+    <h1>Ayesha Aamira</h1>
+    <p>Email: Ayesha08@gmail.com | Phone: +91 8090750643</p>
+
+    <h2>Summary</h2>
+    <p>Passionate software developer with some experience in web development and problem-solving.</p>
+
+    <h2>Experience</h2>
+    <h3>I done some Basic Projects using Python Language</h3>
+    <p>Projects: OCR,OCR with LLAMA,GUI Python (ATM MACHINE)</p>
+    <ul>
+      <li>Now i am learning to develope the web application using HTML, CSS, and JavaScript.</li>
+      <li>For my Internship Project I am working with my team.</li>
+    </ul>
+
+    <h3>Intern - Sota.ai Solutions</h3>
+    <p>I attended the interview in Plant Green Inertia and i got selected as a HR.</p>
+
+    <ul>
+      <li>I am now intern at Sota.ai solutions.</li>
+    </ul>
+
+    <h2>Education</h2>
+    <table border="1">
+      <tr>
+        <th>Institution</th>
+        <th>College name</th>
+        <th>Degree</th>
+        <th>Year</th>
+      </tr>
+      <tr>
+        <th>Madras University</th>
+        <th>Bhaktavatsalam Memorial College for women</th>
+        <th>BCA</th>
+        <th>2024-2027</th>
+      </tr>
+
+    </table><br>
+    <a href="https://www.linkedin.com/login">linkedin profile</a><br>
+    
+
+    <h2>Skills</h2>
+    <p>HTML, CSS, Python, c++</p>
+    <h2>Tools</h2>
+    <ul>
+        <li>ChatGPT</li>
+        <li>Gamma.ai</li>
+        <li>Llama.ai</li>
+        <li>Monica.ai</li>
+        <li>Dora.ai</li>
+    </ul>
+    <table border="1">
+      <tr>
+        <th>name</th>
+        <th>age</th>
+      </tr>
+      {% for data in std_data %}
+      <tr>
+        <td>{{data.name}}</td>
+        <td>{{data.age}}</td>
+      </tr>
+      {% endfor %}
+    </table>
+    </div>
+    
+    <button><a href="{% url 'create' %}">Add Student</a></button>
+</body>
+</html>

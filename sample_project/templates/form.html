@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <h1>Register Student</h1>
+    <form action=""method="POST">
+        {% csrf_token %}
+        
+        {{std_form.as_p}}
+        <br><br>
+        <input type="submit">
+    </form>
+</head>
+<body>
+    
+</body>
+</html>
